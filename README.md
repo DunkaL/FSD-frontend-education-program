@@ -6,16 +6,16 @@ An educational/starter frontend project built on Webpack 5 for rapid development
 
 ## 🛠 Tech Stack
 
-| Category | Tools |
-|----------|-------|
-| **Bundler** | Webpack 5, webpack-cli, webpack-dev-server |
-| **Templating** | Pug (instead of HTML) |
-| **Styles** | SCSS (Sass), PostCSS (Autoprefixer), BEM methodology |
-| **JavaScript** | ES6+, Babel (@babel/preset-env) |
-| **Optimization** | Terser (JS), Optimize CSS Assets, MiniCssExtractPlugin |
-| **Code Quality** | Stylelint (SCSS), ESLint-ready configuration |
-| **Dev Server** | BrowserSync (port 4000) + webpack-dev-server (port 8080) |
-| **Fonts** | Montserrat (Regular, Bold) — local in `src/font/` |
+| Category         | Tools                                                    |
+| ---------------- | -------------------------------------------------------- |
+| **Bundler**      | Webpack 5, webpack-cli, webpack-dev-server               |
+| **Templating**   | Pug (instead of HTML)                                    |
+| **Styles**       | SCSS (Sass), PostCSS (Autoprefixer), BEM methodology     |
+| **JavaScript**   | ES6+, Babel (@babel/preset-env)                          |
+| **Optimization** | Terser (JS), Optimize CSS Assets, MiniCssExtractPlugin   |
+| **Code Quality** | Stylelint (SCSS), ESLint-ready configuration             |
+| **Dev Server**   | BrowserSync (port 4000) + webpack-dev-server (port 8080) |
+| **Fonts**        | Montserrat (Regular, Bold) — local in `src/font/`        |
 
 ---
 
@@ -63,29 +63,16 @@ FSD-frontend-education-program/
 └── README.md
 ```
 
----
-
-## 🚀 Getting Started
-
-### Install Dependencies
-
-```bash
-# Recommended: pnpm (specified in packageManager)
-pnpm install
-
-# Or npm
-npm install
-```
-
 ### Development Commands
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Development build to `dist/` (source-map, no hashes) |
+| Command         | Description                                                                 |
+| --------------- | --------------------------------------------------------------------------- |
+| `npm run dev`   | Development build to `dist/` (source-map, no hashes)                        |
 | `npm run build` | **Production build** to `dist/` (minification, contenthash, folder cleanup) |
-| `npm start` | Start dev server with **HMR** + BrowserSync |
+| `npm start`     | Start dev server with **HMR** + BrowserSync                                 |
 
 > **Important:** Running `npm start` opens two URLs:
+>
 > - `http://localhost:8080` — webpack-dev-server (primary)
 > - `http://localhost:4000` — BrowserSync (scroll/form sync across tabs/devices)
 
@@ -159,11 +146,11 @@ style.scss (entry point)
 
 ### Useful Mixins (`scss/mixins/`)
 
-| Mixin | Purpose |
-|-------|---------|
+| Mixin              | Purpose                                            |
+| ------------------ | -------------------------------------------------- |
 | `_breakpoint.scss` | Responsive breakpoints (`@include bp(md) { ... }`) |
-| `_font-face.scss` | Local font imports |
-| `_burger.scss` | Ready-to-use burger menu styles |
+| `_font-face.scss`  | Local font imports                                 |
+| `_burger.scss`     | Ready-to-use burger menu styles                    |
 
 ---
 
