@@ -2,8 +2,6 @@
 
 An educational/starter frontend project built on Webpack 5 for rapid development of static websites and landing pages without heavy frameworks (React, Vue, Svelte).
 
----
-
 ## 🛠 Tech Stack
 
 | Category         | Tools                                                    |
@@ -16,8 +14,6 @@ An educational/starter frontend project built on Webpack 5 for rapid development
 | **Code Quality** | Stylelint (SCSS), ESLint-ready configuration             |
 | **Dev Server**   | BrowserSync (port 4000) + webpack-dev-server (port 8080) |
 | **Fonts**        | Montserrat (Regular, Bold) — local in `src/font/`        |
-
----
 
 ## 📁 Project Structure
 
@@ -76,8 +72,6 @@ FSD-frontend-education-program/
 > - `http://localhost:8080` — webpack-dev-server (primary)
 > - `http://localhost:4000` — BrowserSync (scroll/form sync across tabs/devices)
 
----
-
 ## ⚙️ Webpack Configuration Highlights
 
 ### Automatic Page Detection
@@ -123,8 +117,6 @@ splitChunks: {
 
 Autoprefixer and Babel transpilation are configured for this target.
 
----
-
 ## 🎨 SCSS Architecture
 
 The project uses a **BEM-like structure** organized in layers:
@@ -152,8 +144,6 @@ style.scss (entry point)
 | `_font-face.scss`  | Local font imports                                 |
 | `_burger.scss`     | Ready-to-use burger menu styles                    |
 
----
-
 ## 📝 Working with Pug
 
 ### Layout Inheritance
@@ -180,8 +170,6 @@ include ../includes/footer
 //- include ../includes/FormAuthorization
 ```
 
----
-
 ## 🔧 Customization
 
 ### Adding a New Page
@@ -199,8 +187,6 @@ include ../includes/footer
 
 Edit variables in `src/scss/_vars.scss` and the mixin in `src/scss/mixins/_breakpoint.scss`.
 
----
-
 ## 📦 Deployment
 
 The `dist/` folder is ready for hosting on any static host:
@@ -210,8 +196,6 @@ The `dist/` folder is ready for hosting on any static host:
 - Any CDN
 
 > **Important:** Run `npm run build` before deploying — this enables minification, filename hashing, and folder cleanup.
-
----
 
 ## 📄 License
 
