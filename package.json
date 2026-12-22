@@ -1,5 +1,5 @@
 {
-  "name": "wepback-as",
+  "name": "webpack-as",
   "version": "1.0.0",
   "description": "webpack frontend",
   "private": true,
@@ -18,7 +18,7 @@
     "> 1%",
     "last 3 versions"
   ],
-  "author": "Вернигоров Александр <alexandrvweb@gmail.com>",
+  "author": "Alexandr Vernigorov",
   "license": "ISC",
   "devDependencies": {
     "@babel/core": "^7.12.10",
